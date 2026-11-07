@@ -1,0 +1,14 @@
+
+> fakhar-portfolio-next@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.5 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.100.209:3000
+✓ Ready in 2.5s
+✓ Running next.config.ts took 125ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+ GET /projects 200 in 965ms (next.js: 395ms, application-code: 570ms)
+ GET / 200 in 216ms (next.js: 28ms, application-code: 188ms)
