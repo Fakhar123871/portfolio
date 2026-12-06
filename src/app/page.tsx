@@ -5,95 +5,138 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  const html = `<section class="hero">
-    <div class="avail-pill"><div class="g-dot"></div> Available for Job Opportunities</div>
+  const html = `<section class="hero hero-split">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="avail-pill"><div class="g-dot"></div> Available for Job Opportunities</div>
+        <div class="top-eng-label"><i class="fa-solid fa-code"></i> Full Stack Engineer</div>
+        <h1 class="hero-name"><span class="grad-name">Fakhar Razzaq</span></h1>
 
-    <div class="hero-card">
-      <div class="hero-ring"></div>
-      <div class="top-eng-label"><i class="fa-solid fa-code"></i> Full Stack Engineer</div>
-      <div class="hero-name"><span class="grad-name">Fakhar Razzaq</span></div>
+        <div class="role-row">
+          <span class="rbadge rb1"><i class="fa-solid fa-layer-group"></i> MERN Stack</span>
+          <span class="role-sep">/</span>
+          <span class="rbadge rb2"><i class="fa-solid fa-brain"></i> AI Engineer</span>
+        </div>
 
-      <div class="role-row">
-        <span class="rbadge rb1"><i class="fa-solid fa-layer-group"></i> MERN Stack</span>
-        <span style="color:var(--text2);font-size:13px">/</span>
-        <span class="rbadge rb2"><i class="fa-solid fa-laptop-code"></i> Laravel Developer</span>
-      </div>
+        <div class="typed-wrap"><span data-typed='["Full Stack Engineer 🚀","MERN Stack Developer ⚡","Laravel Developer 🔴","BSCS Graduate 🎓","React Developer ⚛️","Open to Full-Time Roles 💼"]'></span><span class="cur">|</span></div>
 
-      <div class="typed-wrap"><span data-typed='["Full Stack Engineer 🚀","MERN Stack Developer ⚡","Laravel Developer 🔴","BSCS Graduate 🎓","React Developer ⚛️","Open to Full-Time Roles 💼"]'></span><span class="cur">|</span></div>
+        <p class="hero-lede">I build <strong>production-ready web applications</strong> end to end — from clean, responsive React interfaces to secure Laravel and FastAPI backends.</p>
 
-      <div class="hdiv"></div>
-      <div class="desc-label">// ABOUT</div>
-      <div class="hero-desc">
-        I'm a <span class="hl-purple">Full Stack Web Developer</span> with <span class="hl-cyan">1+ years hands-on experience</span> building production-ready web applications from frontend to backend.<br><br>
-        I specialize in the <span class="hl-cyan">MERN Stack</span> (MongoDB, Express, React, Node) and <span class="hl-pink">Laravel</span> to deliver scalable, high-quality applications.<br><br>
-        <strong>Tech Stack:</strong><br>
-        <span class="stack-line stack-line-1"><span class="stack-label stack-fe">Frontend</span><span class="stack-items">HTML5, CSS3, JavaScript, React, Next.js, Tailwind</span></span>
-        <span class="stack-line stack-line-2"><span class="stack-label stack-be">Backend</span><span class="stack-items">Node.js, Express, Laravel, PHP</span></span>
-        <span class="stack-line stack-line-3"><span class="stack-label stack-db">Database</span><span class="stack-items">MongoDB, MySQL, PostgreSQL</span></span>
-        <span class="stack-line stack-line-4"><span class="stack-label stack-ai">AI Engineering</span><span class="stack-items">Python, FastAPI, Pydantic, SQLAlchemy, OpenAI/Gemini API, HTTPX, Embeddings, RAG, LangChain, LangGraph, Docker, Redis</span></span>
-        <br>
-        <span class="hl-amber">BSCS Graduate</span> (2022 – 2026) with a strong Computer Science foundation — <span class="hl-purple">Data Structures &amp; Algorithms</span>, <span class="hl-cyan">Object-Oriented Programming</span>, <span class="hl-pink">Database Systems</span>, <span class="hl-amber">Operating Systems</span>, Computer Networks, and Software Engineering principles — applied directly to writing clean, efficient, production-grade code.
-      </div>
-      <div class="hdiv"></div>
+        <div class="hero-chips">
+          <span class="hchip"><i class="fa-brands fa-react"></i> React / Next.js</span>
+          <span class="hchip"><i class="fa-brands fa-node-js"></i> Node / Express</span>
+          <span class="hchip"><i class="fa-brands fa-laravel"></i> Laravel</span>
+          <span class="hchip"><i class="fa-solid fa-brain"></i> AI Engineering</span>
+        </div>
 
-      <div class="ai-section">
-        <div class="ai-title">// CS FUNDAMENTALS</div>
-        <div class="ai-tags">
-          <span class="ai-tag">🧮 Data Structures</span><span class="ai-tag">🔁 Algorithms</span>
-          <span class="ai-tag">🧩 OOP</span><span class="ai-tag">🗄️ DBMS</span>
-          <span class="ai-tag">🧠 Problem Solving</span><span class="ai-tag">🔀 Git &amp; Version Control</span>
+        <div class="btns">
+          <a class="btn-p" href="/contact"><i class="fa-solid fa-envelope"></i> Hire Me</a>
+          <a class="btn-cv" href="/assets/Fakhar_Razzaq_Resume.pdf" download><i class="fa-solid fa-download"></i> Download CV</a>
+          <a class="btn-o" href="https://www.linkedin.com/in/fakhar-razzaq-a989753ba" target="_blank" rel="noreferrer">
+            <svg class="isvg" viewBox="0 0 24 24">
+              <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.11 20.45H3.56V9h3.55v11.45z"/>
+            </svg>
+            LinkedIn
+          </a>
         </div>
       </div>
 
-      <div class="ai-section">
-        <div class="ai-title">// AI &amp; MACHINE LEARNING</div>
-        <div class="ai-tags">
-          <span class="ai-tag">🤖 Machine Learning</span><span class="ai-tag">🧠 Deep Learning</span>
-          <span class="ai-tag">⚡ AI Models</span><span class="ai-tag">🔵 SLP</span>
-          <span class="ai-tag">🟣 MLP</span><span class="ai-tag">🖼️ CNN</span>
-          <span class="ai-tag">🔗 ANN</span><span class="ai-tag">📍 KNN</span>
-          <span class="ai-tag">💬 NLP</span><span class="ai-tag">🔤 LLM</span>
-          <span class="ai-tag">📊 SVM</span><span class="ai-tag">🔄 LSTM</span>
+      <div class="hero-visual">
+        <div class="portrait-stage">
+          <div class="portrait-glow"></div>
+          <div class="ring ring-outer"></div>
+          <div class="ring ring-mid"></div>
+          <div class="ring ring-dashed"></div>
+          <div class="orbit-spin">
+            <span class="orbit-dot"></span>
+            <span class="orbit-dot"></span>
+          </div>
+          <div class="portrait-frame">
+            <div class="portrait-inner">
+              <span class="portrait-fallback">FR</span>
+              <img class="portrait-img" src="/assets/profile-hd.webp" width="900" height="1200" alt="Fakhar Razzaq" onerror="this.style.display='none'" />
+            </div>
+          </div>
+          <div class="hero-badge hb-1"><i class="fa-solid fa-code"></i><span>Full Stack</span></div>
+          <div class="hero-badge hb-2"><i class="fa-brands fa-react"></i><span>MERN</span></div>
+          <div class="hero-badge hb-3"><i class="fa-brands fa-laravel"></i><span>Laravel</span></div>
+          <div class="hero-badge hb-4"><i class="fa-solid fa-brain"></i><span>AI Engineering</span></div>
         </div>
-      </div>
-
-      <div class="ai-section">
-        <div class="ai-title">// AI ENGINEERING</div>
-        <div class="ai-tags">
-          <span class="ai-tag">🐍 Python</span><span class="ai-tag">⚡ FastAPI</span>
-          <span class="ai-tag">✅ Pydantic</span><span class="ai-tag">🧬 SQLAlchemy</span>
-          <span class="ai-tag">🐘 PostgreSQL</span><span class="ai-tag">🤖 OpenAI / Gemini API</span>
-          <span class="ai-tag">🌐 HTTPX</span><span class="ai-tag">🔎 Embeddings</span>
-          <span class="ai-tag">📚 RAG</span><span class="ai-tag">🦜 LangChain</span>
-          <span class="ai-tag">🕸️ LangGraph</span><span class="ai-tag">🧪 Pytest</span>
-          <span class="ai-tag">🐳 Docker</span><span class="ai-tag">🟥 Redis</span>
-          <span class="ai-tag">⚙️ GitHub Actions</span>
-        </div>
+        <div class="portrait-status"><span class="g-dot"></span> Open to full-time &amp; freelance</div>
       </div>
     </div>
-
-    <div class="btns">
-  <a class="btn-p" href="/contact">
-    <i class="fa-solid fa-envelope"></i> Hire Me
-  </a>
-
-  <a class="btn-cv" href="/assets/Fakhar_Razzaq_Resume.pdf" download>
-    <i class="fa-solid fa-download"></i> Download CV
-  </a>
-
-  <a class="btn-o" href="https://www.linkedin.com/in/fakhar-razzaq-a989753ba" target="_blank" rel="noreferrer">
-    <svg class="isvg" viewBox="0 0 24 24">
-      <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.11 20.45H3.56V9h3.55v11.45z"/>
-    </svg>
-    LinkedIn
-  </a>
-</div>
 
     <div class="stats">
       <div class="stat"><div class="stat-n" data-count="1" data-suffix="+">0</div><div class="stat-l">Year Experience</div></div>
       <div class="stat"><div class="stat-n" data-count="20" data-suffix="+">0</div><div class="stat-l">Projects</div></div>
       <div class="stat"><div class="stat-n" data-count="20" data-suffix="+">0</div><div class="stat-l">Skills</div></div>
       <div class="stat"><div class="stat-n" data-count="100">0</div><div class="stat-l">% Responsive</div></div>
+    </div>
+  </section>
+
+  <!-- PROFILE / EXPERTISE -->
+  <section class="profile-sec">
+    <div class="sec-head-row reveal">
+      <div>
+        <div class="eye">// PROFILE</div>
+        <div class="sh2">About &amp; Expertise</div>
+        <div class="sdiv"></div>
+      </div>
+      <a class="view-all" href="/about">More about me <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <div class="profile-grid">
+      <div class="profile-about reveal">
+        <div class="desc-label">// ABOUT</div>
+        <div class="hero-desc">
+          I'm a <span class="hl-purple">Full Stack Web Developer</span> with <span class="hl-cyan">1+ years hands-on experience</span> building production-ready web applications from frontend to backend.<br><br>
+          I specialize in the <span class="hl-cyan">MERN Stack</span> (MongoDB, Express, React, Node) and <span class="hl-pink">Laravel</span> to deliver scalable, high-quality applications.<br><br>
+          <strong>Tech Stack:</strong><br>
+          <span class="stack-line stack-line-1"><span class="stack-label stack-fe">Frontend</span><span class="stack-items">HTML5, CSS3, JavaScript, React, Next.js, Tailwind</span></span>
+          <span class="stack-line stack-line-2"><span class="stack-label stack-be">Backend</span><span class="stack-items">Node.js, Express, Laravel, PHP</span></span>
+          <span class="stack-line stack-line-3"><span class="stack-label stack-db">Database</span><span class="stack-items">MongoDB, MySQL, PostgreSQL</span></span>
+          <span class="stack-line stack-line-4"><span class="stack-label stack-ai">AI Engineering</span><span class="stack-items">Python, FastAPI, Pydantic, SQLAlchemy, OpenAI/Gemini API, HTTPX, Embeddings, RAG, LangChain, LangGraph, Docker, Redis</span></span>
+          <br>
+          <span class="hl-amber">BSCS Graduate</span> (2022 – 2026) with a strong Computer Science foundation — <span class="hl-purple">Data Structures &amp; Algorithms</span>, <span class="hl-cyan">Object-Oriented Programming</span>, <span class="hl-pink">Database Systems</span>, <span class="hl-amber">Operating Systems</span>, Computer Networks, and Software Engineering principles — applied directly to writing clean, efficient, production-grade code.
+        </div>
+      </div>
+
+      <div class="profile-tags reveal reveal-1">
+        <div class="ai-section">
+          <div class="ai-title">// CS FUNDAMENTALS</div>
+          <div class="ai-tags">
+            <span class="ai-tag">🧮 Data Structures</span><span class="ai-tag">🔁 Algorithms</span>
+            <span class="ai-tag">🧩 OOP</span><span class="ai-tag">🗄️ DBMS</span>
+            <span class="ai-tag">🧠 Problem Solving</span><span class="ai-tag">🔀 Git &amp; Version Control</span>
+          </div>
+        </div>
+
+        <div class="ai-section">
+          <div class="ai-title">// AI &amp; MACHINE LEARNING</div>
+          <div class="ai-tags">
+            <span class="ai-tag">🤖 Machine Learning</span><span class="ai-tag">🧠 Deep Learning</span>
+            <span class="ai-tag">⚡ AI Models</span><span class="ai-tag">🔵 SLP</span>
+            <span class="ai-tag">🟣 MLP</span><span class="ai-tag">🖼️ CNN</span>
+            <span class="ai-tag">🔗 ANN</span><span class="ai-tag">📍 KNN</span>
+            <span class="ai-tag">💬 NLP</span><span class="ai-tag">🔤 LLM</span>
+            <span class="ai-tag">📊 SVM</span><span class="ai-tag">🔄 LSTM</span>
+          </div>
+        </div>
+
+        <div class="ai-section">
+          <div class="ai-title">// AI ENGINEERING</div>
+          <div class="ai-tags">
+            <span class="ai-tag">🐍 Python</span><span class="ai-tag">⚡ FastAPI</span>
+            <span class="ai-tag">✅ Pydantic</span><span class="ai-tag">🧬 SQLAlchemy</span>
+            <span class="ai-tag">🐘 PostgreSQL</span><span class="ai-tag">🤖 OpenAI / Gemini API</span>
+            <span class="ai-tag">🌐 HTTPX</span><span class="ai-tag">🔎 Embeddings</span>
+            <span class="ai-tag">📚 RAG</span><span class="ai-tag">🦜 LangChain</span>
+            <span class="ai-tag">🕸️ LangGraph</span><span class="ai-tag">🧪 Pytest</span>
+            <span class="ai-tag">🐳 Docker</span><span class="ai-tag">🟥 Redis</span>
+            <span class="ai-tag">⚙️ GitHub Actions</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -185,6 +228,15 @@ export default function Page() {
           <div class="ptags"><span class="ptag">Python</span><span class="ptag">FastAPI</span><span class="ptag">LLM</span><span class="ptag">Multi-Model</span><span class="ptag">RAG</span></div>
           <div class="ptt">Multi-Model AI Agent</div>
           <div class="pd">AI agent that answers questions, reads files, detects bugs, and assists with debugging using multiple models.</div>
+          <span class="pl" style="opacity:.7;cursor:default"><i class="fa-solid fa-code"></i> AI Project</span>
+        </div>
+      </div>
+      <div class="pc feat reveal reveal-3">
+        <div class="pt">🖼️<span class="pnum">AI</span></div>
+        <div class="pb2">
+          <div class="ptags"><span class="ptag">Python</span><span class="ptag">FastAPI</span><span class="ptag">PyTorch</span><span class="ptag">CNN</span><span class="ptag">Computer Vision</span></div>
+          <div class="ptt">AI Image Detector</div>
+          <div class="pd">Deep-learning detector that classifies an uploaded image as real or AI-generated, with a confidence score and instant preview.</div>
           <span class="pl" style="opacity:.7;cursor:default"><i class="fa-solid fa-code"></i> AI Project</span>
         </div>
       </div>

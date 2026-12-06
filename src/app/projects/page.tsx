@@ -65,6 +65,15 @@ export default function Page() {
           <span class="pl" style="opacity:.7;cursor:default"><i class="fa-solid fa-code"></i> AI Project</span>
         </div>
       </div>
+      <div class="pc feat" data-cat="ai">
+        <div class="pt">🖼️<span class="pnum">AI</span></div>
+        <div class="pb2">
+          <div class="ptags"><span class="ptag">Python</span><span class="ptag">FastAPI</span><span class="ptag">PyTorch</span><span class="ptag">CNN</span><span class="ptag">Computer Vision</span></div>
+          <div class="ptt">AI Image Detector</div>
+          <div class="pd">Deep-learning detector that classifies an uploaded image as real or AI-generated, returning a confidence score with an instant preview.</div>
+          <span class="pl" style="opacity:.7;cursor:default"><i class="fa-solid fa-code"></i> AI Project</span>
+        </div>
+      </div>
       <div class="pc feat" data-cat="portfolio">
         <div class="pt">🌐<span class="pnum">01</span></div>
         <div class="pb2">

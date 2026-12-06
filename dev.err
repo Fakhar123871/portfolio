@@ -256,3 +256,743 @@ https://react.dev/link/hydration-mismatch
           ...
     ...
  
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/about" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headRenderTree={{...}}>
+                    <__next_viewport_boundary__>
+                    <MetadataWrapper>
+                      <__next_metadata_boundary__>
+                        <div
+                          hidden={true}
+-                         bis_skin_checked="1"
+                        >
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" suppressHydrationWarning={true}>
+                          <head>
+                          <body
+-                           bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWll..."
+-                           __processed_4649ce9d-133c-4bcb-8c24-8e5a86c1f84d__="true"
+                          >
+                            <div
+                              className="preloader"
+-                             bis_skin_checked="1"
+                            >
+                              <div
+                                className="pl-mark"
+-                               bis_skin_checked="1"
+                              >
+                                <div
+                                  className="pl-logo"
+-                                 bis_skin_checked="1"
+                                >
++                                 FR
+                                <div
+                                  className="pl-bar"
+-                                 bis_skin_checked="1"
+                                >
+                            <div
+                              className="scroll-progress"
+-                             bis_skin_checked="1"
+                            >
+                            <div
+                              className="cursor-glow"
+-                             bis_skin_checked="1"
+                            >
+                            <canvas>
+                            <div
+                              className="bg-anim"
+-                             bis_skin_checked="1"
+                            >
+                              <div
+                                className="orb orb1"
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="orb orb2"
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="orb orb3"
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="orb orb4"
+-                               bis_skin_checked="1"
+                              >
+                            <div
+                              className="grid-bg"
+-                             bis_skin_checked="1"
+                            >
+                            <Navbar>
+                              <nav>
+                                <div
+                                  className="ni"
+-                                 bis_skin_checked="1"
+                                >
+                                  <LinkComponent className="logo-wrap" href="/">
+                                    <a className="logo-wrap" ref={function} onClick={function onClick} ...>
+                                      <div
+                                        className="logo-icon"
+-                                       bis_skin_checked="1"
+                                      >
++                                       FR
+                                      <div
+                                        className="logo-text"
+-                                       bis_skin_checked="1"
+                                      >
+                                  <ul>
+                                  <div
+                                    style={{display:"flex",gap:8,alignItems:"center"}}
+-                                   bis_skin_checked="1"
+                                  >
+                                    <button
+                                      className="tbtn"
+                                      data-theme-toggle={true}
+                                      onClick={function toggleTheme}
+                                      dangerouslySetInnerHTML={{
++                                       __html: "<i class=\"fa-solid fa-sun\"></i> Light"
+-                                       __html: "<i class=\"fa-solid fa-moon\"></i> Dark"
+                                      }}
+                                    >
+                                    ...
+                                <div
+                                  className={"mnav "}
+-                                 bis_skin_checked="1"
+                                >
+                            <div
+                              className="page wrap"
+-                             bis_skin_checked="1"
+                            >
+                            <script>
+                            <Footer>
+                              <footer className="site-footer">
+                                <div
+                                  className="wrap ft-grid"
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+                                    className="ft-brand"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <LinkComponent className="logo-wrap" href="/">
+                                      <a className="logo-wrap" ref={function} onClick={function onClick} ...>
+                                        <div
+                                          className="logo-icon"
+-                                         bis_skin_checked="1"
+                                        >
++                                         FR
+                                        <div
+                                          className="logo-text"
+-                                         bis_skin_checked="1"
+                                        >
+                                    <p>
+                                    <div
+                                      className="socs"
+-                                     bis_skin_checked="1"
+                                    >
+                                  <div
+                                    className="ft-col"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="ft-h"
+-                                     bis_skin_checked="1"
+                                    >
++                                     Quick Links
+                                    ...
+                                  <div
+                                    className="ft-col"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="ft-h"
+-                                     bis_skin_checked="1"
+                                    >
++                                     Get In Touch
+                                    ...
+                                <div
+                                  className="ft-bottom"
+-                                 bis_skin_checked="1"
+                                >
+                            ...
+                  ...
+ 
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollHandler renderTree={{...}}>
+        <InnerScrollHandler scrollRef={{scrollRef:null, ...}} renderTree={{...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="about/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                <RedirectBoundary>
+                  <RedirectErrorBoundary router={{...}}>
+                    <InnerLayoutRouter url="/about" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                      <SegmentViewNode type="page" pagePath="about/page...">
+                        <SegmentTrieNode>
+                        <Page>
+                          <div
+                            dangerouslySetInnerHTML={{
++                             __html: "<section id=\"about\" style=\"padding-top:44px\">\n    <div class=\"eye reveal\..."
+-                             __html: "<section id=\"about\" style=\"padding-top:44px\">\n    <div class=\"eye reveal ..."
+                            }}
+-                           bis_skin_checked="1"
+                          >
+                      ...
+                    ...
+          ...
+    ...
+ 
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollHandler renderTree={{...}}>
+        <InnerScrollHandler scrollRef={{scrollRef:null, ...}} renderTree={{...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="projects/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                <RedirectBoundary>
+                  <RedirectErrorBoundary router={{...}}>
+                    <InnerLayoutRouter url="/projects" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                      <SegmentViewNode type="page" pagePath="projects/p...">
+                        <SegmentTrieNode>
+                        <Page>
+                          <div
+                            dangerouslySetInnerHTML={{
++                             __html: "<section id=\"projects\" style=\"padding-top:44px\">\n    <div class=\"eye reve..."
+-                             __html: "<section id=\"projects\" style=\"padding-top:44px\">\n    <div class=\"eye reve..."
+                            }}
+                          >
+                      ...
+                    ...
+          ...
+    ...
+ 
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headRenderTree={{...}}>
+                    <__next_viewport_boundary__>
+                    <MetadataWrapper>
+                      <__next_metadata_boundary__>
+                        <div
+                          hidden={true}
+-                         bis_skin_checked="1"
+                        >
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" suppressHydrationWarning={true}>
+                          <head>
+                          <body
+-                           bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWll..."
+-                           __processed_8705856e-47b1-49ff-b093-bb93503ebdfe__="true"
+                          >
+                            <div
+                              className="preloader"
+-                             bis_skin_checked="1"
+                            >
+                              <div
+                                className="pl-mark"
+-                               bis_skin_checked="1"
+                              >
+                                <div
+                                  className="pl-logo"
+-                                 bis_skin_checked="1"
+                                >
++                                 FR
+                                <div
+                                  className="pl-bar"
+-                                 bis_skin_checked="1"
+                                >
+                            <div
+                              className="scroll-progress"
+-                             bis_skin_checked="1"
+                            >
+                            <div
+                              className="cursor-glow"
+-                             bis_skin_checked="1"
+                            >
+                            <canvas>
+                            <div
+                              className="bg-anim"
+-                             bis_skin_checked="1"
+                            >
+                              <div
+                                className="orb orb1"
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="orb orb2"
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="orb orb3"
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="orb orb4"
+-                               bis_skin_checked="1"
+                              >
+                            <div
+                              className="grid-bg"
+-                             bis_skin_checked="1"
+                            >
+                            <Navbar>
+                              <nav>
+                                <div
+                                  className="ni"
+-                                 bis_skin_checked="1"
+                                >
+                                  <LinkComponent className="logo-wrap" href="/">
+                                    <a className="logo-wrap" ref={function} onClick={function onClick} ...>
+                                      <div
+                                        className="logo-icon"
+-                                       bis_skin_checked="1"
+                                      >
++                                       FR
+                                      <div
+                                        className="logo-text"
+-                                       bis_skin_checked="1"
+                                      >
+                                  <ul>
+                                  <div
+                                    style={{display:"flex",gap:8,alignItems:"center"}}
+-                                   bis_skin_checked="1"
+                                  >
+                                    <button
+                                      className="tbtn"
+                                      data-theme-toggle={true}
+                                      onClick={function toggleTheme}
+                                      dangerouslySetInnerHTML={{
++                                       __html: "<i class=\"fa-solid fa-sun\"></i> Light"
+-                                       __html: "<i class=\"fa-solid fa-moon\"></i> Dark"
+                                      }}
+                                    >
+                                    ...
+                                <div
+                                  className={"mnav "}
+-                                 bis_skin_checked="1"
+                                >
+                            <div
+                              className="page wrap"
+-                             bis_skin_checked="1"
+                            >
+                            <script>
+                            <Footer>
+                              <footer className="site-footer">
+                                <div
+                                  className="wrap ft-grid"
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+                                    className="ft-brand"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <LinkComponent className="logo-wrap" href="/">
+                                      <a className="logo-wrap" ref={function} onClick={function onClick} ...>
+                                        <div
+                                          className="logo-icon"
+-                                         bis_skin_checked="1"
+                                        >
++                                         FR
+                                        <div
+                                          className="logo-text"
+-                                         bis_skin_checked="1"
+                                        >
+                                    <p>
+                                    <div
+                                      className="socs"
+-                                     bis_skin_checked="1"
+                                    >
+                                  <div
+                                    className="ft-col"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="ft-h"
+-                                     bis_skin_checked="1"
+                                    >
++                                     Quick Links
+                                    ...
+                                  <div
+                                    className="ft-col"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="ft-h"
+-                                     bis_skin_checked="1"
+                                    >
++                                     Get In Touch
+                                    ...
+                                <div
+                                  className="ft-bottom"
+-                                 bis_skin_checked="1"
+                                >
+                            ...
+                  ...
+ 
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollHandler renderTree={{...}}>
+        <InnerScrollHandler scrollRef={{scrollRef:null, ...}} renderTree={{...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                        <SegmentViewNode type="page" pagePath="page.tsx">
+                          <SegmentTrieNode>
+                          <Page>
+                            <div
+                              dangerouslySetInnerHTML={{
++                               __html: "<section class=\"hero\">\n    <div class=\"avail-pill\"><div class=\"g-dot\">..."
+-                               __html: "<section class=\"hero\">\n    <div class=\"avail-pill\" bis_skin_checked=\"1\..."
+                              }}
+-                             bis_skin_checked="1"
+                            >
+                        ...
+                      ...
+          ...
+ 
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/contact" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headRenderTree={{...}}>
+                    <__next_viewport_boundary__>
+                    <MetadataWrapper>
+                      <__next_metadata_boundary__>
+                        <div
+                          hidden={true}
+-                         bis_skin_checked="1"
+                        >
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" suppressHydrationWarning={true}>
+                          <head>
+                          <body
+-                           bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWll..."
+-                           __processed_ae4644de-d90b-4033-b8a9-5bf023d27cce__="true"
+                          >
+                            <div
+                              className="preloader"
+-                             bis_skin_checked="1"
+                            >
+                              <div
+                                className="pl-mark"
+-                               bis_skin_checked="1"
+                              >
+                                <div
+                                  className="pl-logo"
+-                                 bis_skin_checked="1"
+                                >
++                                 FR
+                                <div
+                                  className="pl-bar"
+-                                 bis_skin_checked="1"
+                                >
+                            <div
+                              className="scroll-progress"
+-                             bis_skin_checked="1"
+                            >
+                            <div
+                              className="cursor-glow"
+-                             bis_skin_checked="1"
+                            >
+                            <canvas>
+                            <div
+                              className="bg-anim"
+-                             bis_skin_checked="1"
+                            >
+                              <div
+                                className="orb orb1"
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="orb orb2"
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="orb orb3"
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="orb orb4"
+-                               bis_skin_checked="1"
+                              >
+                            <div
+                              className="grid-bg"
+-                             bis_skin_checked="1"
+                            >
+                            <Navbar>
+                              <nav>
+                                <div
+                                  className="ni"
+-                                 bis_skin_checked="1"
+                                >
+                                  <LinkComponent className="logo-wrap" href="/">
+                                    <a className="logo-wrap" ref={function} onClick={function onClick} ...>
+                                      <div
+                                        className="logo-icon"
+-                                       bis_skin_checked="1"
+                                      >
++                                       FR
+                                      <div
+                                        className="logo-text"
+-                                       bis_skin_checked="1"
+                                      >
+                                  <ul>
+                                  <div
+                                    style={{display:"flex",gap:8,alignItems:"center"}}
+-                                   bis_skin_checked="1"
+                                  >
+                                    <button
+                                      className="tbtn"
+                                      data-theme-toggle={true}
+                                      onClick={function toggleTheme}
+                                      dangerouslySetInnerHTML={{
++                                       __html: "<i class=\"fa-solid fa-sun\"></i> Light"
+-                                       __html: "<i class=\"fa-solid fa-moon\"></i> Dark"
+                                      }}
+                                    >
+                                    ...
+                                <div
+                                  className={"mnav "}
+-                                 bis_skin_checked="1"
+                                >
+                            <div
+                              className="page wrap"
+-                             bis_skin_checked="1"
+                            >
+                            <script>
+                            <Footer>
+                              <footer className="site-footer">
+                                <div
+                                  className="wrap ft-grid"
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+                                    className="ft-brand"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <LinkComponent className="logo-wrap" href="/">
+                                      <a className="logo-wrap" ref={function} onClick={function onClick} ...>
+                                        <div
+                                          className="logo-icon"
+-                                         bis_skin_checked="1"
+                                        >
++                                         FR
+                                        <div
+                                          className="logo-text"
+-                                         bis_skin_checked="1"
+                                        >
+                                    <p>
+                                    <div
+                                      className="socs"
+-                                     bis_skin_checked="1"
+                                    >
+                                  <div
+                                    className="ft-col"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="ft-h"
+-                                     bis_skin_checked="1"
+                                    >
++                                     Quick Links
+                                    ...
+                                  <div
+                                    className="ft-col"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="ft-h"
+-                                     bis_skin_checked="1"
+                                    >
++                                     Get In Touch
+                                    ...
+                                <div
+                                  className="ft-bottom"
+-                                 bis_skin_checked="1"
+                                >
+                            ...
+                  ...
+ 
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollHandler renderTree={{...}}>
+        <InnerScrollHandler scrollRef={{scrollRef:null, ...}} renderTree={{...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="contact/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                <RedirectBoundary>
+                  <RedirectErrorBoundary router={{...}}>
+                    <InnerLayoutRouter url="/contact" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                      <SegmentViewNode type="page" pagePath="contact/pa...">
+                        <SegmentTrieNode>
+                        <Page>
+                          <div
+                            dangerouslySetInnerHTML={{
++                             __html: "<section id=\"contact\" style=\"padding-top:44px\">\n    <div class=\"eye revea..."
+-                             __html: "<section id=\"contact\" style=\"padding-top:44px\">\n    <div class=\"eye revea..."
+                            }}
+-                           bis_skin_checked="1"
+                          >
+                      ...
+                    ...
+          ...
+    ...
+ 
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollHandler renderTree={{...}}>
+        <InnerScrollHandler scrollRef={{scrollRef:null, ...}} renderTree={{...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="projects/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                <RedirectBoundary>
+                  <RedirectErrorBoundary router={{...}}>
+                    <InnerLayoutRouter url="/projects" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                      <SegmentViewNode type="page" pagePath="projects/p...">
+                        <SegmentTrieNode>
+                        <Page>
+                          <div
+                            dangerouslySetInnerHTML={{
++                             __html: "<section id=\"projects\" style=\"padding-top:44px\">\n    <div class=\"eye reve..."
+-                             __html: "<section id=\"projects\" style=\"padding-top:44px\">\n    <div class=\"eye reve..."
+                            }}
+                          >
+                      ...
+                    ...
+          ...
+    ...
+ 

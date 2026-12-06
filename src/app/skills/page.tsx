@@ -5,6 +5,74 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
+  const wheelSkills: { name: string; cat: string; dot: string }[] = [
+    { name: "HTML5", cat: "fe", dot: "#e34f26" },
+    { name: "CSS3", cat: "fe", dot: "#1572b6" },
+    { name: "JavaScript", cat: "fe", dot: "#f7df1e" },
+    { name: "React", cat: "fe", dot: "#61dafb" },
+    { name: "Tailwind CSS", cat: "fe", dot: "#38bdf8" },
+    { name: "TypeScript", cat: "fe", dot: "#3178c6" },
+    { name: "Next.js", cat: "fe", dot: "#94a3b8" },
+    { name: "Node.js", cat: "be", dot: "#3c873a" },
+    { name: "Express.js", cat: "be", dot: "#94a3b8" },
+    { name: "Laravel", cat: "be", dot: "#ff2d20" },
+    { name: "PHP", cat: "be", dot: "#777bb4" },
+    { name: "REST APIs", cat: "be", dot: "#2dd4bf" },
+    { name: "JWT Auth", cat: "be", dot: "#f59e0b" },
+    { name: "MongoDB", cat: "db", dot: "#47a248" },
+    { name: "MySQL", cat: "db", dot: "#00758f" },
+    { name: "PostgreSQL", cat: "ai", dot: "#4169e1" },
+    { name: "Data Structures", cat: "cs", dot: "#2dd4bf" },
+    { name: "Algorithms", cat: "cs", dot: "#60a5fa" },
+    { name: "OOP", cat: "cs", dot: "#f59e0b" },
+    { name: "DBMS", cat: "cs", dot: "#38bdf8" },
+    { name: "Git", cat: "tools", dot: "#f05032" },
+    { name: "GitHub", cat: "tools", dot: "#94a3b8" },
+    { name: "VS Code", cat: "tools", dot: "#3b82f6" },
+    { name: "Postman", cat: "tools", dot: "#ff6c37" },
+    { name: "Figma", cat: "tools", dot: "#a259ff" },
+    { name: "Vite", cat: "tools", dot: "#646cff" },
+    { name: "Problem Solving", cat: "addl", dot: "#fbbf24" },
+    { name: "SDLC", cat: "addl", dot: "#2dd4bf" },
+    { name: "Debugging", cat: "addl", dot: "#ef4444" },
+    { name: "API Integration", cat: "addl", dot: "#38bdf8" },
+    { name: "Responsive UI", cat: "addl", dot: "#60a5fa" },
+    { name: "Python", cat: "ai", dot: "#3776ab" },
+    { name: "FastAPI", cat: "ai", dot: "#009688" },
+    { name: "Pydantic", cat: "ai", dot: "#e92063" },
+    { name: "SQLAlchemy", cat: "ai", dot: "#b45309" },
+    { name: "OpenAI / Gemini", cat: "ai", dot: "#10a37f" },
+    { name: "HTTPX", cat: "ai", dot: "#0ea5e9" },
+    { name: "Embeddings", cat: "ai", dot: "#8b5cf6" },
+    { name: "RAG", cat: "ai", dot: "#f59e0b" },
+    { name: "LangChain", cat: "ai", dot: "#22c55e" },
+    { name: "LangGraph", cat: "ai", dot: "#6366f1" },
+    { name: "Pytest", cat: "ai", dot: "#0a9edc" },
+    { name: "Docker", cat: "ai", dot: "#2496ed" },
+    { name: "Redis", cat: "ai", dot: "#dc382d" },
+    { name: "GitHub Actions", cat: "ai", dot: "#60a5fa" },
+  ];
+
+  const wheelRings = [
+    { start: 0, end: 8, offset: -90 },
+    { start: 8, end: 23, offset: -82 },
+    { start: 23, end: wheelSkills.length, offset: -86 },
+  ];
+
+  const wheelHTML = wheelRings
+    .map((ring, ri) => {
+      const items = wheelSkills.slice(ring.start, ring.end);
+      const step = 360 / items.length;
+      const chips = items
+        .map((s, i) => {
+          const angle = (ring.offset + i * step).toFixed(2);
+          return `<div class="wheel-item" style="--angle:${angle}deg"><div class="wheel-counter wheel-counter-${ri + 1}"><span class="wheel-chip" data-cat="${s.cat}"><span class="wheel-dot" style="--dot:${s.dot}"></span>${s.name}</span></div></div>`;
+        })
+        .join("");
+      return `<div class="wheel-track wheel-track-${ri + 1}">${chips}</div>`;
+    })
+    .join("");
+
   const html = `<section id="skills" style="padding-top:44px">
     <div class="eye reveal">// SKILLS</div>
     <div class="sh2 reveal">Tech Stack</div>
@@ -145,7 +213,14 @@ export default function Page() {
     </div>
 
 
-    <div class="sk-tabs reveal" style="margin-top:40px" data-tabs="#skills-grid">
+    <div class="reveal" style="margin-top:44px">
+      <div class="eye">// ALL SKILLS</div>
+      <div class="sh2" style="font-size:clamp(18px,2.6vw,24px)">Skills Constellation</div>
+      <p class="ssub" style="margin-bottom:0">Every technology in my toolkit, mapped in one orbit — use the filters to explore by category.</p>
+      <div class="sdiv" style="margin-top:14px"></div>
+    </div>
+
+    <div class="sk-tabs reveal" style="margin-top:8px" data-tabs="#skills-grid">
       <button class="tab active" data-filter="all">All</button>
       <button class="tab" data-filter="fe">Frontend</button>
       <button class="tab" data-filter="be">Backend</button>
@@ -156,7 +231,22 @@ export default function Page() {
       <button class="tab" data-filter="addl">Additional</button>
     </div>
 
-    <div class="sg reveal" id="skills-grid">
+    <div id="skills-grid">
+      <div class="skills-wheel-stage reveal">
+        <div class="skills-wheel">
+          <div class="wheel-glow"></div>
+          <div class="wheel-ring wheel-ring-1"></div>
+          <div class="wheel-ring wheel-ring-2"></div>
+          <div class="wheel-ring wheel-ring-3"></div>
+          <div class="wheel-core">
+            <span class="wheel-core-glow"></span>
+            <span class="wheel-core-inner"><i class="fa-solid fa-code"></i><span>Skills</span></span>
+          </div>
+          ${wheelHTML}
+        </div>
+      </div>
+
+      <div class="sg wheel-fallback reveal">
       <div class="sc" data-cat="fe"><div class="si"><i class="fa-brands fa-html5"></i></div><div class="sn">HTML5</div></div>
       <div class="sc" data-cat="fe"><div class="si"><i class="fa-brands fa-css3-alt"></i></div><div class="sn">CSS3</div></div>
       <div class="sc" data-cat="fe"><div class="si"><i class="fa-brands fa-js"></i></div><div class="sn">JavaScript</div></div>
@@ -202,6 +292,7 @@ export default function Page() {
       <div class="sc" data-cat="ai"><div class="si"><i class="fa-brands fa-docker"></i></div><div class="sn">Docker</div></div>
       <div class="sc" data-cat="ai"><div class="si"><i class="fa-solid fa-memory"></i></div><div class="sn">Redis</div></div>
       <div class="sc" data-cat="ai"><div class="si"><i class="fa-brands fa-github"></i></div><div class="sn">GitHub Actions</div></div>
+      </div>
     </div>
   </section>`;
   return <div dangerouslySetInnerHTML={{ __html: html }} />;

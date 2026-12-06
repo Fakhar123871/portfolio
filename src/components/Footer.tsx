@@ -58,6 +58,9 @@ export default function Footer() {
         </div>
         <div className="ft-col">
           <div className="ft-h">Get In Touch</div>
+          <a className="ft-link" href="https://fakhardev.vercel.app" target="_blank" rel="noreferrer">
+            <i className="fa-solid fa-globe"></i> fakhardev.vercel.app
+          </a>
           <a className="ft-link" href="mailto:fakharrazzaqahmad@gmail.com">
             <i className="fa-solid fa-envelope"></i> fakharrazzaqahmad@gmail.com
           </a>
